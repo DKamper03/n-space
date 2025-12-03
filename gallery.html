@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- Head for the website (shows up in the tab) -->
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1"/>
+    <meta name="description" content="This is my personal final project for web development class.
+    It's a demonstration of my ability as a web dev.">
+    <title>N-Space // Gallery</title>
+    <!-- Bootstrap Stylesheet -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.1/dist/css/bootstrap.min.css">
+    <!-- Font Awesome Stylesheet -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Header for the top of the website -->
+    <header>
+        <img src="images/logo.png" width="auto" height="100px" alt="logo">
+    </header>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="music.html">Music</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main body -->
+    <main>
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-sm-12">
+                    <div class="text-box">
+                        <h2>Welcome to the gallery!</h2>
+                        <hr>
+                        <p>
+                            In my spare time I enjoy taking pictures. I'm not professional by any
+                            means and I take pictures from my phone, but photography is a hobby
+                            I enjoy greatly. Here are some pictures I took recently.
+                        </p>
+                    </div>
+                </div> <!-- column end -->
+            </div> <!-- row end -->
+            
+            <div class="row">
+                <div class="col-sm-12">
+                    <div class="gallery">
+                        <div class="preview">
+                            <img id="preview" src="images/magic.jpeg" style="display:block;margin:0 auto;" 
+                                alt="An autumn scene"  height="600" width="800"/>
+                        </div>
+
+                        <div class="gallery-thumbnails" style="margin:0 auto;text-align:center">
+                            <img onclick="document.getElementById('preview').src=document.getElementById('img1').src" id="img1" src="images/bee-and-flower.jpeg" alt="" />
+                            <img onclick="document.getElementById('preview').src= document.getElementById('img2').src;" id="img2" src="images/cat.jpeg" alt=""  />
+                            <img onclick="document.getElementById('preview').src = document.getElementById('img3').src;" id="img3" src="images/magic.jpeg" alt="" />
+                            <img onclick="document.getElementById('preview').src = document.getElementById('img4').src;" id="img4" src="images/treeline.jpeg" alt="" />
+                            <img onclick="document.getElementById('preview').src = document.getElementById('img5').src;" id="img5" src="images/autumn.jpeg" alt=""  />
+                            <img onclick="document.getElementById('preview').src = document.getElementById('img6').src;" id="img6" src="images/bus-stop.jpeg" alt="" />
+                            <img onclick="document.getElementById('preview').src = document.getElementById('img7').src;" id="img7" src="images/dock.jpeg" alt="" />
+                            <img onclick="document.getElementById('preview').src = document.getElementById('img8').src;" id="img8" src="images/crossing.jpeg" alt="" />
+                        </div>
+                    </div>
+                </div> <!-- column ends here -->
+            </div> <!-- row ends here -->
+        </div>
+    </main>
+
+    <!-- Page footer -->
+    <footer>
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-sm-6">
+                    <h2>Thanks for stopping by</h2>
+                    <p>
+                        I hope you enjoyed your time in N-Space. Before you go, check out
+                        some of my other work.
+                    </p>
+                </div> <!-- column end -->
+
+                <div class="col-sm-6">
+                    <a href="https://github.com/DKamper03">
+                        <i class="fa fa-github" aria-hidden="true"></i>
+                        Check out my Github!
+                    </a>
+                    <br>
+
+                    <a href="https://www.youtube.com/@Sheepy765.">
+                        <i class="fa fa-youtube-play" aria-hidden="true"></i>
+                        Check out my YouTube channel!
+                    </a>
+                    <br>
+
+                    <a href="https://soundcloud.com/sheepy765">
+                        <i class="fa fa-soundcloud" aria-hidden="true"></i>
+                        Listen to my SoundCloud!
+                    </a>
+                    <br>
+                </div> <!-- column end -->
+            </div> <!-- row end -->
+        </div>
+
+        <div class="second-footer">
+            <p>
+                &copy; Copyright me 2025
+            </p>
+        </div>
+    </footer>
+
+    <!--jQuery, Popper, and Bootstrap Javascript files -->
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.6.0/dist/jquery.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
